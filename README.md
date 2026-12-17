@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Matheus Ciocari!
 
-<!--
-**CiocariGit/CiocariGit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Entry-Level Software Developer | Informatics Technician
 
-Here are some ideas to get you started:
+I'm a software development enthusiast from Brazil, 
+with a technical background in Informatics from 
+Instituto Federal Farroupilha (IFFar), completed in 2026.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software engineering, backend 
+development, databases, Linux systems and 
+AI-assisted software development.
+
+## Technical Skills
+
+**Programming Languages**
+- C++
+- Python
+- PHP
+- SQL
+
+**Technologies & Tools**
+- Qt Creator
+- PDO
+- Git & GitHub
+- HTML, CSS and JavaScript
+- Linux / Debian
+
+**Other Knowledge**
+- Object-Oriented Programming
+- Relational Databases
+- Networking Fundamentals
+- AI-Assisted Development
+- Debugging and Problem Solving
+
+## Featured Projects
+
+### StokTech
+Academic web application for laboratory inventory 
+and component loan management.
+
+Technologies: PHP, PDO, SQL, HTML, CSS and JavaScript.
+
+### C++ Desktop Application
+Team-based desktop application developed with 
+C++ and Qt Creator.
+
+### Linux Networking Lab
+Practical experience with Debian, pfSense, 
+DHCP, NAT and Samba.
+
+## Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/matheus-ciocari-209046436/
+- Email: matheusschmitzciocari@gmail.com
+- Location: Frederico Westphalen, Brazil
